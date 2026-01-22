@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manifestations et Événements - Yessmine Ghariani</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome pour les icônes des réseaux sociaux -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container">
+        <div class="logo">
+            <h1>Yessmine Ghariani</h1>
+        </div>
+
+        <span class="mobile-nav-toggle">☰</span>
+
+        <nav id="navmenu">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="manifestations.html" class="active">Manifestations</a></li>
+                <li><a href="certif.html">Certifications</a></li>
+                <li><a href="quizz.html">Quizz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-social-links">
+            <a href="https://www.facebook.com/votre-profil" target="_blank" title="Facebook">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/votre-profil" target="_blank" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/votre-username" target="_blank" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- En-tête de page -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Manifestations et Événements</h1>
+            <p>Ma participation à des conférences, formations et événements technologiques</p>
+        </div>
+    </section>
+
+    <!-- Section Manifestations -->
+    <section class="manifestations">
+
+       
+
+        <!-- Timeline des événements -->
+        <div class="timeline">
+
+            <!-- Événement 1 -->
+            <article class="evenement">
+                <span class="event-icon">🎯</span>
+                <span class="event-type hackathon">Hackathon</span>
+                <h2>Hackathon IoT</h2>
+                <div class="event-meta">
+                    <span class="event-date">Avril 2025</span>
+                    <span class="event-location">Université Internationale de Technologie</span>
+                </div>
+                <p>Développement d'une solution domotique connectée avec Raspberry Pi et capteurs IoT. Projet présenté en équipe et prototypé en 48 heures.</p>
+            </article>
+
+            <!-- Événement 2 -->
+            <article class="evenement">
+                <span class="event-icon">🔬</span>
+                <span class="event-type workshop">Atelier</span>
+                <h2>Atelier Python et Machine Learning</h2>
+                <div class="event-meta">
+                    <span class="event-date">Février 2025</span>
+                    <span class="event-location">Sfax</span>
+                </div>
+                <p>Formation pratique sur la création de modèles prédictifs et l'analyse de données avec Python et bibliothèques ML.</p>
+            </article>
+
+            <!-- Événement 3 -->
+            <article class="evenement">
+                <span class="event-icon">🎤</span>
+                <span class="event-type conference">Conférence</span>
+                <h2>Conférence IEEE Tunisia</h2>
+                <div class="event-meta">
+                    <span class="event-date">Novembre 2024</span>
+                    <span class="event-location">Tunis</span>
+                </div>
+                <p>Présentation d'un poster sur la cybersécurité dans les systèmes IoT. Participation aux ateliers de sécurité réseau et machine learning.</p>
+            </article>
+
+            <!-- Événement 4 -->
+            <article class="evenement">
+                <span class="event-icon">⚡</span>
+                <span class="event-type journee">Journée</span>
+                <h2>Journée Nationale de l'Électronique</h2>
+                <div class="event-meta">
+                    <span class="event-date">Mai 2024</span>
+                    <span class="event-location">Sfax</span>
+                </div>
+                <p>Participation à des ateliers sur les systèmes embarqués et l'IoT. Découverte des dernières technologies en électronique et robotique.</p>
+            </article>
+
+            <!-- Événement 5 -->
+            <article class="evenement">
+                <span class="event-icon">💻</span>
+                <span class="event-type formation">Formation</span>
+                <h2>Formation "Développement Web avec Spring Boot et Thymeleaf"</h2>
+                <div class="event-meta">
+                    <span class="event-date">Juin 2023</span>
+                    <span class="event-location">En ligne</span>
+                </div>
+                <p>Acquis : création d'applications web responsives, gestion de bases de données et intégration front-end/back-end.</p>
+            </article>
+
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2025 - Yessmine Ghariani - Tous droits réservés</p>
+        
+        <div class="footer-social-links">
+            <a href="https://www.facebook.com/votre-profil" target="_blank" title="Facebook">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/votre-profil" target="_blank" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/votre-username" target="_blank" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Menu burger mobile
+    const mobileToggle = document.querySelector('.mobile-nav-toggle');
+    const navMenu = document.querySelector('#navmenu');
+    
+    if (mobileToggle) {
+        mobileToggle.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+            this.textContent = navMenu.classList.contains('active') ? '✕' : '☰';
+        });
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizz - Yessmine Ghariani</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/quizz.css">
+</head>
+<body>
+    <!-- ===== NAVIGATION ===== -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Yessmine Ghariani</h1>
+            </div>
+            <span class="mobile-nav-toggle">☰</span>
+            <nav id="navmenu">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="parcours.html">Parcours</a></li>
+                    <li><a href="competences.html">Compétences</a></li>
+                    <li><a href="stages.html">Stages</a></li>
+                    <li><a href="certifications.html">Certifications</a></li>
+                    <li><a href="quizz.html" class="active">Quizz</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== PAGE HEADER ===== -->
+    <section class="page-header">
+        <h1>Quizz Informatique</h1>
+        <p>Testez vos connaissances en informatique</p>
+    </section>
+
+    <!-- ===== QUIZZ SECTION ===== -->
+    <main>
+        <section class="quiz">
+            <!-- Introduction -->
+            <div class="quiz-intro">
+                <h2>📝 Instructions</h2>
+                <p>Ce quizz contient 15 questions sur différents domaines de l'informatique.</p>
+                <ul>
+                    <li>Toutes les questions sont obligatoires</li>
+                    <li>Une seule réponse par question</li>
+                    <li>Cliquez sur "Soumettre le Quizz" pour voir votre résultat</li>
+                </ul>
+            </div>
+
+            <!-- Progression -->
+            <div class="quiz-progress">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressBar"></div>
+                </div>
+                <p class="progress-text">
+                    <span id="answeredCount">0</span> / 15 questions répondues
+                </p>
+            </div>
+
+            <!-- Formulaire -->
+            <form id="quizForm">
+                <div id="questions"></div>
+                
+                <div id="errorMessage" class="error-message"></div>
+                
+                <button type="submit" class="quiz-btn">
+                    <span>Soumettre le Quizz</span>
+                    <span class="btn-icon">→</span>
+                </button>
+            </form>
+
+            <!-- Résultat -->
+            <div id="result" class="result"></div>
+        </section>
+    </main>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script src="js/quizz.js"></script>
+    <script>
+    const mobileToggle = document.querySelector('.mobile-nav-toggle');
+const navMenu = document.querySelector('#navmenu');
+
+if (mobileToggle && navMenu) {
+    mobileToggle.addEventListener('click', () => {
+        navMenu.classList.toggle('active');
+        mobileToggle.textContent = navMenu.classList.contains('active') ? '✕' : '☰';
+    });
+}
+</script>
+</body>
+</html>

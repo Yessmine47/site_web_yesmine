@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Certifications - Yessmine Ghariani</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome pour les icônes des réseaux sociaux -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container">
+        <div class="logo">
+            <h1>Yessmine Ghariani</h1>
+        </div>
+
+        <span class="mobile-nav-toggle">☰</span>
+
+        <nav id="navmenu">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="manifestations.html">Manifestations</a></li>
+                <li><a href="certif.html" class="active">Certifications</a></li>
+                <li><a href="quizz.html">Quizz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-social-links">
+            <a href="https://www.facebook.com/votre-profil" target="_blank" title="Facebook">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/votre-profil" target="_blank" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/votre-username" target="_blank" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- En-tête de page -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Mes Certifications</h1>
+            <p>Mes certifications professionnelles et formations techniques</p>
+        </div>
+    </section>
+
+    <!-- Section Certifications -->
+    <section class="certifications">
+
+        <!-- Grille de certifications -->
+        <div class="certifications-grid">
+
+            <!-- Certification 1 -->
+            <article class="certification-card">
+                <span class="cert-badge">🛡️</span>
+                <span class="cert-provider microsoft">Microsoft</span>
+                <h2>Security, Compliance, and Identity Fundamentals</h2>
+                <p class="cert-date">Novembre 2024</p>
+                <p class="cert-description">Certification Microsoft couvrant les concepts fondamentaux de sécurité, conformité et identité dans le cloud Azure.</p>
+                <a href="https://verify.certiport.com" target="_blank" class="cert-verify">Vérifier la certification</a>
+            </article>
+
+            <!-- Certification 2 -->
+            <article class="certification-card">
+                <span class="cert-badge">🤖</span>
+                <span class="cert-provider microsoft">Microsoft</span>
+                <h2>Azure AI Fundamentals</h2>
+                <p class="cert-date">Novembre 2024</p>
+                <p class="cert-description">Certification Microsoft validant les connaissances fondamentales en intelligence artificielle et services cognitifs Azure.</p>
+                <a href="https://verify.certiport.com" target="_blank" class="cert-verify">Vérifier la certification</a>
+            </article>
+
+            <!-- Certification 3 -->
+            <article class="certification-card">
+                <span class="cert-badge">📡</span>
+                <span class="cert-provider club">Club Robotique</span>
+                <h2>Certification de participation en Internet des Objets (IoT)</h2>
+                <p class="cert-date">Octobre 2023</p>
+                <p class="cert-description">Formation avec le club robotique sur l'Internet des Objets, incluant l'utilisation et la programmation de la carte ESP32.</p>
+            </article>
+
+            <!-- Certification 4 -->
+            <article class="certification-card">
+                <span class="cert-badge">⚡</span>
+                <span class="cert-provider club">Club Robotique</span>
+                <h2>Certification de participation en Arduino</h2>
+                <p class="cert-date">Octobre 2023</p>
+                <p class="cert-description">Formation pratique avec le club robotique sur la programmation et l'utilisation de la carte Arduino pour la création de projets électroniques.</p>
+            </article>
+
+        </div>
+
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2025 - Yessmine Ghariani - Tous droits réservés</p>
+        
+        <div class="footer-social-links">
+            <a href="https://www.facebook.com/votre-profil" target="_blank" title="Facebook">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/votre-profil" target="_blank" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/votre-username" target="_blank" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Menu burger mobile
+    const mobileToggle = document.querySelector('.mobile-nav-toggle');
+    const navMenu = document.querySelector('#navmenu');
+    
+    if (mobileToggle) {
+        mobileToggle.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+            this.textContent = navMenu.classList.contains('active') ? '✕' : '☰';
+        });
+    }
+</script>
+
+</body>
+</html>

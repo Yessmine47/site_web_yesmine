@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Parcours Académique - Yessmine Ghariani</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome pour les icônes des réseaux sociaux -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container">
+        <div class="logo">
+            <h1>Yessmine Ghariani</h1>
+        </div>
+
+        <span class="mobile-nav-toggle">☰</span>
+
+        <nav id="navmenu">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html" class="active">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="manifestations.html">Manifestations</a></li>
+                <li><a href="certif.html">Certifications</a></li>
+                <li><a href="quizz.html">Quizz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-social-links">
+            <a href="https://www.facebook.com/votre-profil" target="_blank" title="Facebook">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/votre-profil" target="_blank" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/votre-username" target="_blank" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- En-tête de page -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Mon Parcours Académique</h1>
+            <p>De mes débuts au lycée jusqu'à ma formation d'ingénieur</p>
+        </div>
+    </section>
+
+    <!-- Section Parcours -->
+    <section class="parcours">
+        <div class="diplome">
+            <h2>Baccalauréat Sciences Expérimentales</h2>
+            <p>Lycée Tayeb M'hiri, Sfax - 2022</p>
+            
+        </div>
+
+        <div class="diplome">
+            <h2>Licence en Technologies de l'Information et de la Communication</h2>
+            <p>École Nationale d'Électronique et des Télécommunications, Sfax - 2025</p>
+            
+        </div>
+
+        <div class="diplome">
+            <h2>1ère année Cycle d'Ingénieur</h2>
+            <p>Institut International de Technologie, spécialité Informatique - En cours</p>
+           
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>© 2025 - Yessmine Ghariani - Tous droits réservés</p>
+        
+        <div class="footer-social-links">
+            <a href="https://www.facebook.com/votre-profil" target="_blank" title="Facebook">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/votre-profil" target="_blank" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/votre-username" target="_blank" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Menu burger mobile
+    const mobileToggle = document.querySelector('.mobile-nav-toggle');
+    const navMenu = document.querySelector('#navmenu');
+    
+    if (mobileToggle) {
+        mobileToggle.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+            this.textContent = navMenu.classList.contains('active') ? '✕' : '☰';
+        });
+    }
+</script>
+
+</body>
+</html>
+
